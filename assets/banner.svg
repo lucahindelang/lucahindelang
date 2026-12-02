@@ -28,7 +28,7 @@
   <!-- Logo -->
   <g transform="translate(64 62)">
     <rect width="56" height="56" rx="13" fill="#1f1f1f" stroke="#ffffff" stroke-opacity=".14"/>
-    <text x="28" y="36" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#fff">l<tspan fill="#c12872">.</tspan>h<tspan fill="#c12872">.</tspan></text>
+    <g transform="scale(.875)"><g fill="none" stroke="#fff" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 16H14V46M8.5 46H19.2M27.3 16V46M27.3 35.5c0-4.6 2.4-7.5 5.8-7.5s5.4 2.6 5.4 7V46"/></g><rect x="44" y="43.3" width="12.5" height="5.4" rx="1.2" fill="#e0358a"/></g>
   </g>
   <text x="138" y="98" class="mono" font-size="16" fill="#e0559a" letter-spacing="2">~/github</text>
 
